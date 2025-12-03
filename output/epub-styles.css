@@ -1,0 +1,168 @@
+/* AI2030 EPUB Styles */
+
+/* Body and General Text */
+body {
+  font-family: "Georgia", "Times New Roman", serif;
+  line-height: 1.6;
+  margin: 1.5em;
+  text-align: justify;
+  font-size: 1em;
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  font-size: 1.8em;
+  font-weight: bold;
+  margin-top: 3em;
+  margin-bottom: 2em;
+  page-break-before: always;
+  line-height: 1.3;
+}
+
+h2 {
+  text-align: center;
+  font-size: 1.4em;
+  font-weight: bold;
+  margin-top: 2em;
+  margin-bottom: 1.5em;
+}
+
+h3 {
+  text-align: center;
+  font-size: 1.2em;
+  font-weight: normal;
+  font-style: italic;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+/* Paragraphs */
+p {
+  margin: 0;
+  text-indent: 1.5em;
+  orphans: 2;
+  widows: 2;
+}
+
+/* First paragraph after heading - no indent */
+h1 + p,
+h2 + p,
+h3 + p,
+.no-indent {
+  text-indent: 0;
+}
+
+/* Scene breaks */
+.scene-break {
+  text-align: center;
+  margin: 2em 0;
+  font-size: 1.2em;
+  letter-spacing: 0.5em;
+}
+
+hr {
+  border: none;
+  text-align: center;
+  margin: 2em 0;
+}
+
+hr:after {
+  content: "* * *";
+  display: inline-block;
+  letter-spacing: 0.5em;
+}
+
+/* Emphasis */
+em {
+  font-style: italic;
+}
+
+strong {
+  font-weight: bold;
+}
+
+/* Block quotes */
+blockquote {
+  margin: 1.5em 2em;
+  font-style: italic;
+  text-indent: 0;
+}
+
+/* Front Matter */
+.halftitle,
+.titlepage,
+.copyright,
+.dedication {
+  page-break-before: always;
+  page-break-after: always;
+}
+
+.titlepage {
+  text-align: center;
+  margin-top: 30%;
+}
+
+.copyright {
+  font-size: 0.85em;
+  text-align: left;
+  text-indent: 0;
+  line-height: 1.4;
+}
+
+.dedication {
+  text-align: center;
+  font-style: italic;
+  margin-top: 40%;
+}
+
+/* Table of Contents */
+nav#toc ol,
+nav#toc ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+nav#toc li {
+  margin: 0.5em 0;
+}
+
+nav#toc a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Chapter starts */
+.chapter {
+  page-break-before: always;
+}
+
+/* Back Matter */
+.about-author,
+.acknowledgments {
+  page-break-before: always;
+}
+
+/* Links */
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Page breaks */
+.page-break {
+  page-break-after: always;
+}
+
+.page-break-before {
+  page-break-before: always;
+}
+
+/* Prevent page breaks */
+.keep-together {
+  page-break-inside: avoid;
+}

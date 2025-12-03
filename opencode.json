@@ -1,0 +1,89 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  
+  "theme": "opencode",
+  "model": "anthropic/claude-sonnet-4-5",
+  "small_model": "anthropic/claude-haiku-4-5",
+  "autoupdate": true,
+  
+  "tui": {
+    "scroll_speed": 3,
+    "scroll_acceleration": {
+      "enabled": true
+    }
+  },
+
+  "tools": {
+    "bash": true,
+    "edit": true,
+    "write": true,
+    "read": true,
+    "grep": true,
+    "glob": true,
+    "list": true,
+    "todowrite": true,
+    "todoread": true,
+    "webfetch": true
+  },
+
+  "permission": {
+    "edit": "allow",
+    "bash": {
+      "wc *": "allow",
+      "cat *": "allow",
+      "head *": "allow",
+      "tail *": "allow",
+      "ls *": "allow",
+      "pandoc *": "allow",
+      "git status": "allow",
+      "git diff*": "allow",
+      "git log*": "allow",
+      "git add*": "ask",
+      "git commit*": "ask",
+      "npm *": "ask",
+      "npx *": "ask",
+      "*": "ask"
+    },
+    "webfetch": "allow",
+    "doom_loop": "ask",
+    "external_directory": "ask"
+  },
+
+  "instructions": [
+    "planning/outline.md",
+    "metadata/book-info.yaml"
+  ],
+
+  "agent": {
+    "write": {
+      "description": "Creative writing mode - drafts new content with high creativity",
+      "mode": "primary",
+      "model": "anthropic/claude-sonnet-4-5",
+      "temperature": 0.7
+    },
+    
+    "edit": {
+      "description": "Editing mode - reviews and refines content with precision",
+      "mode": "primary",
+      "model": "anthropic/claude-sonnet-4-5",
+      "temperature": 0.3,
+      "permission": {
+        "edit": "ask"
+      }
+    }
+  },
+
+  "mcp": {
+    "context7": {
+      "type": "remote",
+      "url": "https://mcp.context7.com/mcp",
+      "enabled": true
+    }
+  },
+
+  "formatter": {
+    "prettier": {
+      "disabled": false
+    }
+  }
+}

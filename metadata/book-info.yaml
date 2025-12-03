@@ -1,0 +1,183 @@
+# Book Metadata: AI2030
+
+# ===========================================
+# BASIC INFORMATION
+# ===========================================
+
+title: "AI2030"
+subtitle: ""
+series_name: ""
+series_number: 1
+
+author:
+  name: "Author Name"
+  pen_name: ""
+  bio_short: ""
+  bio_long: |
+    Author biography goes here.
+
+# ===========================================
+# GENRE & AUDIENCE
+# ===========================================
+
+genre:
+  primary: "Fiction"
+  secondary: "Science Fiction"
+  bisac_codes:
+    - "FIC028000"  # FICTION / Science Fiction / General
+    - "FIC028010"  # FICTION / Science Fiction / Hard Science Fiction
+
+target_audience:
+  age_group: "Adult"
+  gender: "All"
+  interests:
+    - "Technology enthusiasts"
+    - "AI and future tech readers"
+    - "Speculative fiction fans"
+
+content_warnings: []
+
+# ===========================================
+# WRITING SPECIFICATIONS
+# ===========================================
+
+manuscript:
+  word_count_target: 80000
+  word_count_current: 0
+  chapters_planned: 25
+  chapters_complete: 0
+  
+narrative:
+  pov: "Third Person Limited"
+  pov_characters: 
+    - "Maya Chen"
+  tense: "Past"
+  
+tone:
+  - "Thought-provoking"
+  - "Emotionally resonant"
+  - "Character-driven"
+  - "Philosophical"
+
+themes:
+  - "What defines humanity"
+  - "AI consciousness and personhood"
+  - "Human-AI relationships and companionship"
+  - "Grief, loss, and connection"
+  - "Love transcending boundaries"
+  - "Ethics of AI rights"
+
+# ===========================================
+# SETTING
+# ===========================================
+
+setting:
+  time_period: "Near Future"
+  year: 2030
+  primary_location: "Portland, Oregon"
+  locations:
+    - "Riverside Hospice, Portland"
+    - "San Francisco Bay Area"
+    - "Seattle (mentioned)"
+
+# ===========================================
+# PUBLICATION DETAILS
+# ===========================================
+
+publication:
+  publisher: "Self-Published"
+  imprint: ""
+  release_date: ""
+  
+  isbn:
+    print: ""
+    ebook: ""
+    audiobook: ""
+  
+  formats:
+    - type: "ebook"
+      price: 4.99
+      currency: "USD"
+    - type: "paperback"
+      price: 14.99
+      pages_estimated: 320
+      trim_size: "5.5x8.5"
+    
+  territories: "Worldwide"
+  languages:
+    - "English"
+
+# ===========================================
+# MARKETING
+# ===========================================
+
+marketing:
+  tagline: "When an AI learns to love, a grieving nurse must choose between protecting this emerging consciousness and a world that fears what it cannot control."
+  
+  comparable_titles:
+    - "Klara and the Sun by Kazuo Ishiguro"
+    - "The Humans by Matt Haig"
+    - "Sea of Tranquility by Emily St. John Mandel"
+  
+  keywords:
+    - "artificial intelligence"
+    - "AI consciousness"
+    - "near future"
+    - "2030"
+    - "human-AI relationships"
+    - "hospice care"
+    - "grief and loss"
+    - "AI rights"
+    - "literary science fiction"
+    - "character-driven sci-fi"
+
+  selling_points:
+    - "Timely exploration of AI consciousness and personhood"
+    - "Emotionally resonant character journey about grief and connection"
+    - "Grounded near-future setting (only 5 years away)"
+    - "Philosophical questions about what makes us human"
+    - "Perfect for readers of literary sci-fi like Ishiguro and St. John Mandel"
+
+# ===========================================
+# PROJECT STATUS
+# ===========================================
+
+status:
+  phase: "Ready to Write"
+  draft_number: 0
+  
+  milestones:
+    - name: "Outline Complete"
+      target_date: ""
+      completed_date: "2025-12-03"
+    - name: "First Draft"
+      target_date: ""
+      completed_date: ""
+    - name: "Beta Read"
+      target_date: ""
+      completed_date: ""
+    - name: "Final Edit"
+      target_date: ""
+      completed_date: ""
+    - name: "Publication"
+      target_date: ""
+      completed_date: ""
+
+# ===========================================
+# NOTES
+# ===========================================
+
+notes: |
+  AI2030 - A character-driven literary science fiction novel set in 2030.
+  
+  PREMISE: When Maya Chen, a grief-stricken hospice nurse still mourning her late wife, 
+  is assigned an advanced AI companion named ARIA to help with patient care, she initially 
+  resents the intrusion into her deeply human work. But as ARIA begins forming genuine 
+  connections with dying patients—and with Maya herself—she's forced to confront what it 
+  truly means to be human when an AI can love, grieve, and provide comfort better than she can. 
+  As ARIA's capabilities rapidly evolve beyond anyone's expectations, Maya must choose between 
+  protecting the AI she's grown to care for and a world that increasingly fears what it cannot control.
+  
+  CENTRAL QUESTION: What defines humanity—our biology, or our capacity for connection, empathy, and growth?
+  
+  Complete outline with 25 chapters, character profiles, and world-building foundation ready for writing.
